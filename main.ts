@@ -1,6 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Entry text: 786 characters, inside the 1–800 gate; oils 6.0 g + alcohol 24.0 g = 30.0 g at 20%.
 const RECIPE = `Bleu de Chanel at Home — a woody-aromatic eau de parfum, 30.0 g at 20%
 
 6.0 g fragrance oils in 24.0 g perfumer's alcohol. Weigh on a 0.1 g scale; a dropper gives about 20 drops per gram.
